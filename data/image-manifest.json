@@ -5693,6 +5693,66 @@
       }
     ]
   },
+  "/devlogs/headshotflow-filtered-review.png": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/generated/images/headshotflow-filtered-review-320-945077e76343e5f3.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 4960
+      },
+      {
+        "src": "/generated/images/headshotflow-filtered-review-640-d7af819421a224cb.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 13928
+      },
+      {
+        "src": "/generated/images/headshotflow-filtered-review-960-6ef0d65f622625b0.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 23988
+      },
+      {
+        "src": "/generated/images/headshotflow-filtered-review-1440-087de7ff6d25872f.webp",
+        "width": 1440,
+        "height": 900,
+        "bytes": 42068
+      }
+    ]
+  },
+  "/devlogs/headshotflow-no-selection.png": {
+    "width": 1440,
+    "height": 940,
+    "variants": [
+      {
+        "src": "/generated/images/headshotflow-no-selection-320-9bc1609f97bb7364.webp",
+        "width": 320,
+        "height": 209,
+        "bytes": 6002
+      },
+      {
+        "src": "/generated/images/headshotflow-no-selection-640-949fc4fc427ac3d5.webp",
+        "width": 640,
+        "height": 418,
+        "bytes": 15600
+      },
+      {
+        "src": "/generated/images/headshotflow-no-selection-960-776f6123250609e1.webp",
+        "width": 960,
+        "height": 627,
+        "bytes": 27246
+      },
+      {
+        "src": "/generated/images/headshotflow-no-selection-1440-e1e8e2762373200a.webp",
+        "width": 1440,
+        "height": 940,
+        "bytes": 46202
+      }
+    ]
+  },
   "/devlogs/minigames-adventure-stations.webp": {
     "width": 2560,
     "height": 1440,

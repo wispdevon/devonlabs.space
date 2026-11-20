@@ -24,6 +24,15 @@ Coverage is incremental: the entries below were individually reconciled through 
 - Verification: 60 frontend tests, 38 backend unit tests, and 45 integration checks passed before release. The public service and static asset checksums were verified after deployment.
 - Next steps: maintain the current supervised release and triage future operator feedback.
 
+## HeadshotFlow
+
+- Purpose: a local desktop editor and CLI for preparing portrait photos, with the Qt interface and CLI sharing `gibbon_core`.
+- Repository: [wispdevon/GibbonPfp](https://github.com/wispdevon/GibbonPfp).
+- Website: [Devon Labs software portfolio](https://devonlabs.space/software/); [queue-controls devlog](https://devonlabs.space/devlogs/headshotflow-batch-controls/).
+- Status: active development. The 21 November selection and bulk-edit update is verified in the local install; it is not a new package release.
+- Last meaningful update: 2026-11-21 — made filter-hidden selections visible, blocked empty selected-photo actions, added a confirmation before copying settings to the queue, and clarified the empty and review states. The Linux install check, CTest 2/2, CLI integration, and clean Wayland startup passed. [Verification and screenshot details](devlogs.md).
+- Next steps: keep each photo's approval tied to that photo and validate future changes with native Qt checks before packaging.
+
 ## Devon Labs
 
 - Purpose: portfolio for software, photography, film, coffee, and shop offerings; central project tracking.

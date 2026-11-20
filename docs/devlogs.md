@@ -135,3 +135,11 @@ Capture lesson: wait for the selected control's actual ARIA state and finish
 finite animations before taking screenshots. An immediate capture can show a
 half-transitioned TLS choice or an import field before its upload widget is
 ready. Check the final image itself, not only whether the screenshot call ran.
+
+## HeadshotFlow queue controls — 21 November 2026
+
+- Post: [Making the photo queue clearer and safer](https://devonlabs.space/devlogs/headshotflow-batch-controls/).
+- Scope: clearer empty-workspace actions, filtered selection counts, guards for empty batch operations, and confirmation before copying settings across the queue. The shared image engine is unchanged.
+- Verification on local source revision `0c71735`: `scripts/install-local.sh` passed, CTest passed 2/2, the CLI integration checks passed, and startup was checked in a clean Linux/Wayland session. The site post is not an app package or release announcement.
+- Native captures use the synthetic review fixture and built-in sample only. `headshotflow-filtered-review.png` (1440×900, SHA-256 `217011be4317cd939ddec312d0c7a2d6c77a9c2cdbda1fa0c7667a8dfb383262`) shows a checked photo outside the active filter; `headshotflow-no-selection.png` (1440×940, SHA-256 `7a80e60755179dabb3747b7dfa974e8308170254e710c1fa3bc857a8b1a6af2f`) shows selected-photo actions disabled.
+- Site lint, seven unit tests, image/media integrity checks, the Node 22 production build, and the existing headless browser suite passed. The initial build stopped at the existing Next.js security reminder; the documented retry passed without dependency changes. Focused article checks confirmed index navigation, canonical metadata, eager/lazy responsive image decoding, four viewport widths (320/390/768/1440), no horizontal overflow, no-JavaScript content, zero WCAG A/AA violations, and no console errors. Deployment and production verification will be recorded after they complete.
