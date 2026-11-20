@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     type: 'article',
     publishedTime: `${post.date}T00:00:00+07:00`,
     authors: ['Wisp'],
-    images: [{ url: '/devlogs/headshotflow-filtered-review.png', width: 1440, height: 900, alt: 'HeadshotFlow queue filtered to photos that need review, with a selected photo outside the filter called out.' }],
+    images: [{ url: '/devlogs/headshotflow-workspace-export.png', width: 1440, height: 900, alt: 'HeadshotFlow with three checked sample portraits, one crop outline over the oriented source, and a separate processed Result.' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: post.title,
     description: post.description,
-    images: ['/devlogs/headshotflow-filtered-review.png'],
+    images: ['/devlogs/headshotflow-workspace-export.png'],
   },
 };
 
@@ -31,6 +31,7 @@ const contents = [
   ['empty', 'No selection means no batch'],
   ['apply-all', 'Confirm a queue-wide copy'],
   ['verification', 'What I checked'],
+  ['workspace-follow-up', 'Three samples and two export paths'],
 ];
 
 function Screenshot({ name, alt, caption, height, priority = false }: { name: string; alt: string; caption: string; height: number; priority?: boolean }) {
@@ -47,9 +48,9 @@ export default function HeadshotFlowBatchControlsDevlog() {
       <Link href="/devlogs/">← Devlogs</Link>
       <p className={styles.meta}><time dateTime={post.date}>{post.dateLabel}</time> · By Wisp · Desktop software</p>
       <h1>{post.title}</h1>
-      <p className={styles.lead}>A photo queue has two scopes: the image open in the editor and the photos marked for a batch. HeadshotFlow now shows which checked photos a filter hides, prevents empty selection actions, and asks before copying settings across the queue.</p>
+      <p className={styles.lead}>A photo queue has two scopes: the image open in the editor and the photos marked for a batch. HeadshotFlow shows which checked photos a filter hides, prevents empty selection actions, and asks before copying settings across the queue. The dated follow-up below covers the sample batch, split source and result panes, and export choices.</p>
       <Screenshot name="headshotflow-filtered-review" height={900} priority alt="HeadshotFlow shows two photos selected, with the Needs review filter active and a note that one selected photo is outside the filter." caption="A filtered review queue keeps the hidden checked photo in view as a count." />
-      <p className={styles.note}>This is a local development snapshot of HeadshotFlow, not a packaged app release. The screenshots use an illustrated test portrait rather than a user photo.</p>
+      <p className={styles.note}>This is a local development snapshot of HeadshotFlow, not a packaged app release. The captures use generated or synthetic portraits, not personal photos.</p>
     </header>
 
     <nav className={styles.contents} aria-label="Article contents">
@@ -88,6 +89,12 @@ export default function HeadshotFlowBatchControlsDevlog() {
       <p>The native screenshots above use synthetic test images. This update changes queue and application controls; the shared image engine remains the processing path for both the desktop app and CLI.</p>
       <p>A clean Linux launch exposed a GTK platform-theme initialization failure before the workspace loaded. Linux now defaults to Qt’s built-in theme; the configured XDG file chooser remains available with <code>gibbonpfp -platformtheme xdgdesktopportal</code>. I checked the default startup on the Linux/Wayland machine used for this update.</p>
       <p>Source project: <a href="https://github.com/wispdevon/GibbonPfp">HeadshotFlow on GitHub</a>.</p>
+    </section>
+
+    <section id="workspace-follow-up" tabIndex={-1} aria-labelledby="workspace-follow-up-title">
+      <h2 id="workspace-follow-up-title">Follow-up · 21 November 2026</h2>
+      <p>On a fresh workspace, <strong>Load sample</strong> adds three generated portraits and checks them. Loading it again returns to the first existing sample, adds any missing portraits, and leaves existing checked states and settings in place. <strong>Preview / Crop</strong> shows the oriented source with one movable outline, bounded by the image edges. <strong>Result</strong> shows the processed current photo separately. Drag the queue, editor, and inspector dividers within their width limits, or focus a divider with <strong>Tab</strong> and use <strong>Left</strong> / <strong>Right</strong> to resize. <strong>Export as…</strong> opens scope and output settings. <strong>Quick Export</strong> repeats the last successful scope, settings, and destination. Before a successful destination is saved, its first click opens <strong>Export as…</strong>. With three samples checked and no previous successful export, the first export defaults to <strong>Checked photos (3)</strong> and their assigned output settings.</p>
+      <Screenshot name="headshotflow-workspace-export" height={900} alt="HeadshotFlow with three checked synthetic sample portraits, one crop outline over the oriented source, a separate processed Result, and Frame and Refine tabs." caption="The sample batch keeps source framing and processed output in separate panes." />
     </section>
     <Link className={styles.back} href="/devlogs/">← All devlogs</Link>
   </article>;

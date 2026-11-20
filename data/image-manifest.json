@@ -5753,6 +5753,36 @@
       }
     ]
   },
+  "/devlogs/headshotflow-workspace-export.png": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/generated/images/headshotflow-workspace-export-320-64baa20c23a7472f.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 6840
+      },
+      {
+        "src": "/generated/images/headshotflow-workspace-export-640-9c1869033c2a0101.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 21848
+      },
+      {
+        "src": "/generated/images/headshotflow-workspace-export-960-d3714af8b2745919.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 43678
+      },
+      {
+        "src": "/generated/images/headshotflow-workspace-export-1440-40944649ca2e6dfc.webp",
+        "width": 1440,
+        "height": 900,
+        "bytes": 88724
+      }
+    ]
+  },
   "/devlogs/minigames-adventure-stations.webp": {
     "width": 2560,
     "height": 1440,

@@ -9,7 +9,7 @@ export const minigamesDevlog = {
 export const headshotFlowDevlog = {
   href: '/devlogs/headshotflow-batch-controls/',
   title: 'Making the photo queue clearer and safer',
-  description: 'HeadshotFlow now shows selections hidden by filters, guards empty batch actions, and confirms settings copied across the queue.',
+  description: 'HeadshotFlow keeps checked selections visible, adds a three-photo sample workflow, separates source framing from Result, and distinguishes repeat from configurable export.',
   date: '2026-11-21',
   dateLabel: '21 November 2026',
 };
