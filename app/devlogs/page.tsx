@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import { pageMetadata } from '../portfolio/page-metadata';
-import { headshotFlowDevlog, minigamesDevlog } from '../../data/devlogs';
+import { culltivateDevlog, headshotFlowDevlog, minigamesDevlog } from '../../data/devlogs';
 import styles from './devlogs.module.css';
 
 export const metadata = pageMetadata('devlogs', 'Development notes from Devon Labs: decisions, experiments, and lessons from building software.');
 
 const posts = [
+  { post: culltivateDevlog, category: 'Culltivate' },
   { post: headshotFlowDevlog, category: 'Desktop software' },
   { post: minigamesDevlog, category: 'Minecraft' },
 ];

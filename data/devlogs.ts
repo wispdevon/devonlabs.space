@@ -13,3 +13,12 @@ export const headshotFlowDevlog = {
   date: '2026-11-21',
   dateLabel: '21 November 2026',
 };
+
+export const culltivateDevlog = {
+  href: '/devlogs/culltivate/',
+  title: 'From reading the frame to shipping the keepers',
+  description: 'How Culltivate 0.8.0–0.8.2 helps you inspect colour and exposure, send keepers to RapidRAW, and sync saved labels and crops to Immich.',
+  date: '2026-12-02',
+  dateLabel: '2 December 2026',
+  project: 'Culltivate',
+};
