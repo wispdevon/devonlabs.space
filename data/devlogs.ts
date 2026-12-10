@@ -22,3 +22,11 @@ export const culltivateDevlog = {
   dateLabel: '2 December 2026',
   project: 'Culltivate',
 };
+
+export const immichAutoStackDevlog = {
+  href: '/devlogs/immich-auto-stack/',
+  title: 'Let Immich group the photos before stacking them',
+  description: 'A CLIP-assisted mode for Immich Auto Stack, with a capture-time guard, overlap checks, and a dry-run path.',
+  date: '2026-12-10',
+  dateLabel: '10 December 2026',
+};
